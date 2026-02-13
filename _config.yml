@@ -19,9 +19,9 @@
 # in the templates via {{ site.myvariable }}.
 
 title: gabriela barros
-email: bgg@unc.edu
+email: gabgbarros@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  math & cs student
+  student of theoretical neuroscience
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "gigibarros.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: gigiseleb
