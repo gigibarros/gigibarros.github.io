@@ -4,26 +4,13 @@ title:  "Hello world!"
 date:   2026-02-13 02:04:00 -0500
 categories: jekyll update
 ---
-You’ll find this post in your `_posts` directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run `jekyll serve`, which launches a web server and auto-regenerates your site when a file is updated.
+This is my first blog post. Helloooo!
 
-Jekyll requires blog post files to be named according to the following format:
+My name is Gabriela, and I'm a fourth year undergraduate at the University of North Carolina at Chapel Hill. I enjoy thinking about thinking—-specifically, how the ways we think are shaped by our experiences, which then guides our behavior and shapes our experiences in a strange and fascinating closed loop. 
 
-`YEAR-MONTH-DAY-title.MARKUP`
+We are continuously bombarded with streams of information from our environment that carry far more information than our sensory systems, powerful as they are, could ever possibly process, and so our brains must choose what information to process. I want to understand the computational strategies our brains use to accomplish this and why these strategies are employed over others. And like a true mathematician, I want to formalize these questions through the language of mathematics.
 
-Where `YEAR` is a four-digit number, `MONTH` and `DAY` are both two-digit numbers, and `MARKUP` is the file extension representing the format used in the file. After that, include the necessary front matter. Take a look at the source for this post to get an idea about how it works.
+There's a lot more I'm interested in, which I'll talk about in future posts, but this curiosity is the root of most of my (scientific) interests.
 
-Jekyll also offers powerful support for code snippets:
+Welcome!
 
-{% highlight ruby %}
-def print_hi(name)
-  puts "Hi, #{name}"
-end
-print_hi('Tom')
-#=> prints 'Hi, Tom' to STDOUT.
-{% endhighlight %}
-
-Check out the [Jekyll docs][jekyll-docs] for more info on how to get the most out of Jekyll. File all bugs/feature requests at [Jekyll’s GitHub repo][jekyll-gh]. If you have questions, you can ask them on [Jekyll Talk][jekyll-talk].
-
-[jekyll-docs]: https://jekyllrb.com/docs/home
-[jekyll-gh]:   https://github.com/jekyll/jekyll
-[jekyll-talk]: https://talk.jekyllrb.com/
